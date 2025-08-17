@@ -1,0 +1,14 @@
+# Ignore restore scripts
+restore/
+
+# Ignore Borg repository (local backup)
+borg_repos/
+
+# Ignore any swap or temp files
+*.swp
+*.tmp
+*.bak
+
+# Ignore system files
+.DS_Store
+
